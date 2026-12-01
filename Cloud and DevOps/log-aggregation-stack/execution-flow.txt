@@ -1,0 +1,22 @@
+1. Get the project files
+   In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.
+2. Extract the ZIP
+   In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.
+3. Open the project instructions
+   Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.
+4. Check the required tools
+   Use the README prerequisites and inspect docker-compose.yml to identify the required language/runtime and versions. Install those tools before continuing.
+5. Start required services
+   If the README requires containers, install Docker Desktop, review the compose file and its environment variables, then run docker compose up --build from this folder.
+6. Configure local settings
+   Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.
+7. Start the project
+   Follow the exact Run/Usage command in the README. If no command is documented, locate the entry file described by the project overview; do not try random files.
+8. Review service configuration
+   Inspect image/build definitions, ports, volumes, environment variables and dependencies before starting containers.
+9. Start the local stack
+   Run docker compose up --build from the folder containing the compose file, following any project-specific initialization command.
+10. Verify service readiness
+   Check container status and logs, then open the project URL or run its documented health check.
+11. Check the result
+   Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.

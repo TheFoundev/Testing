@@ -1,0 +1,3 @@
+name: typed-mini-stack
+runtime: nodejs
+description: Type-safe Kubernetes web service deployment mini project

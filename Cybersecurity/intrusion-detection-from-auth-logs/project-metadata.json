@@ -1,0 +1,14 @@
+﻿{
+    "id":  "intrusion-detection-from-auth-logs",
+    "name":  "Intrusion Detection from Auth Logs",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/221-bashar/log-analysis-api",
+    "stack":  "Python; Flask; HTML; CSS; JavaScript; Docker",
+    "goal":  "Parse authentication log lines and raise deterministic failed-login and sensitive-path rule alerts with a dashboard/API.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "api/app.py",
+    "expectedFileCount":  7,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  29
+}

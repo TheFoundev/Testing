@@ -1,0 +1,14 @@
+﻿{
+    "id":  "server-monitoring-dashboard",
+    "name":  "Server Monitoring Dashboard",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/mdawar/nats-dashboard",
+    "stack":  "Astro; SolidJS; TypeScript; NATS HTTP monitoring API; Docker/Caddy",
+    "goal":  "Fetch and display live NATS server monitoring endpoints in a static installable browser dashboard without historical retention.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "src/pages/[...path].astro",
+    "expectedFileCount":  80,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  152
+}

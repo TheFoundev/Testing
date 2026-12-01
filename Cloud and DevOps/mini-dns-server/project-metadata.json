@@ -1,0 +1,14 @@
+﻿{
+    "id":  "mini-dns-server",
+    "name":  "Mini DNS Server",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/alexsilva/MINI-DNS-Server",
+    "stack":  "Python; dnslib; UDP sockets; SQLite",
+    "goal":  "Serve DNS queries on a configurable local UDP address, cache resolved records with TTLs in SQLite, and retry ranked public upstream resolvers.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "scripts/mdns.py",
+    "expectedFileCount":  7,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  12
+}

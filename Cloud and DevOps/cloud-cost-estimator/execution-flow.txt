@@ -1,0 +1,20 @@
+1. Get the project files
+   In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.
+2. Extract the ZIP
+   In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.
+3. Open the project instructions
+   Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.
+4. Check the required tools
+   Use the README prerequisites and inspect package.json to identify the required language/runtime and versions. Install those tools before continuing.
+5. Install JavaScript dependencies
+   Open a terminal in the folder containing package.json and run npm install. After installation, use the README's run command.
+6. Configure local settings
+   Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.
+7. Start the project
+   Follow the README for any required build step. If this is a static site with no build step, open index.html in a browser.
+8. Static application shell and UI composition
+   Map the HTML entry point to browser modules and user controls. Trace the named implementation and outputs in this stage.
+9. Forecasts, risk, and budget milestones
+   Understand how present totals become a planning horizon. Trace the named implementation and outputs in this stage.
+10. Check the result
+   Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.

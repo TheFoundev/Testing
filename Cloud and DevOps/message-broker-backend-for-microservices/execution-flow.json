@@ -1,0 +1,84 @@
+{
+    "key":  "message-broker-backend-for-microservices",
+    "title":  "Message Broker Backend for Microservices",
+    "domain":  "Cloud \u0026 DevOps",
+    "difficulty":  "Final-Year",
+    "technologies":  [
+                         "Erlang",
+                         "RabbitMQ",
+                         "AMQP",
+                         "Prometheus",
+                         "Docker"
+                     ],
+    "summary":  "Architect an asynchronous order-processing backend using a multi-protocol broker with quorum queues, dead-letter exchanges, retries and backpressure under burst load.",
+    "basis":  "source_run_section",
+    "sourceReference":  "README.md Run/Usage",
+    "steps":  [
+                  {
+                      "title":  "Get the project files",
+                      "detail":  "In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.",
+                      "source":  "Learning workspace",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Extract the ZIP",
+                      "detail":  "In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.",
+                      "source":  "Extracted project folder",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Open the project instructions",
+                      "detail":  "Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.",
+                      "source":  "README.md",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the required tools",
+                      "detail":  "Use the README prerequisites and inspect docker-compose.yml to identify the required language/runtime and versions. Install those tools before continuing.",
+                      "source":  "docker-compose.yml",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Start required services",
+                      "detail":  "If the README requires containers, install Docker Desktop, review the compose file and its environment variables, then run docker compose up --build from this folder.",
+                      "source":  "docker-compose.yml",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Configure local settings",
+                      "detail":  "Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.",
+                      "source":  "README configuration",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Start the project",
+                      "detail":  "Follow the exact Run/Usage command in the README. If no command is documented, locate the entry file described by the project overview; do not try random files.",
+                      "source":  "README Run / Usage section",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Install the documented requirements",
+                      "detail":  "Install only the dependencies declared by the source project and use the runtime version specified in its instructions. Source instruction: curl localhost:8080/health",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Run the documented entry point",
+                      "detail":  "Use the command shown in this project\u0027s Run/Usage section. Keep the terminal open and note its ready message or error. Source instruction: curl -X POST localhost:8080/orders \\",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Follow the project workflow",
+                      "detail":  "Use the sample input or browser controls documented by the project. Trace the input to the output described in the source instructions. Source instruction: -H \u0027content-type: application/json\u0027 \\",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the result",
+                      "detail":  "Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.",
+                      "source":  "App window / terminal output / sample input",
+                      "kind":  "output"
+                  }
+              ]
+}

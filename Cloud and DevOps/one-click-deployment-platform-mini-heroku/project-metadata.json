@@ -1,0 +1,14 @@
+﻿{
+    "id":  "one-click-deployment-platform-mini-heroku",
+    "name":  "One-Click Deployment Platform (mini Heroku)",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/mhd-Sami/mini-heroku",
+    "stack":  "Python; FastAPI; SQLAlchemy; Docker SDK; Traefik; SQLite or configured Supabase",
+    "goal":  "Prototype a small hosted-app platform with user profiles, deployment records, build/deployment APIs, Docker containers, and Traefik routing.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "backend/main.py",
+    "expectedFileCount":  28,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  44
+}

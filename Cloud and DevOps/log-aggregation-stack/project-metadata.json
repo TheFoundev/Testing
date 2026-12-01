@@ -1,0 +1,14 @@
+﻿{
+    "id":  "log-aggregation-stack",
+    "name":  "Log Aggregation Stack",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/cassiomolin/log-aggregation-spring-boot-elastic-stack",
+    "stack":  "Java; Spring Boot; Logback/SLF4J; Elasticsearch; Logstash; Kibana; Docker Compose",
+    "goal":  "Run two Spring Boot services that emit structured application logs into an Elastic Stack for centralized inspection.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "docker-compose.yml",
+    "expectedFileCount":  13,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  50
+}

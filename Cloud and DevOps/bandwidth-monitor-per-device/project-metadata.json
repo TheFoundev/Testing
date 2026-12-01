@@ -1,0 +1,14 @@
+﻿{
+    "id":  "bandwidth-monitor-per-device",
+    "name":  "Bandwidth Monitor per Device",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/magicx78/ha-openwrt-router",
+    "stack":  "Home Assistant; Python; OpenWrt ubus/rpcd JSON-RPC; custom frontend panel",
+    "goal":  "Configure Home Assistant to collect OpenWrt router and access-point data, expose device/client entities, and visualize mesh topology and traffic.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "custom_components/openwrt_router/__init__.py",
+    "expectedFileCount":  49,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  151
+}

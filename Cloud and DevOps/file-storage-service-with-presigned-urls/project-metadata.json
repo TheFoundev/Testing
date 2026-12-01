@@ -1,0 +1,14 @@
+﻿{
+    "id":  "file-storage-service-with-presigned-urls",
+    "name":  "File Storage Service with Presigned URLs",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/imbrace-co/file",
+    "stack":  "TypeScript; Hono; S3-compatible object storage; Drizzle ORM; PostgreSQL/MySQL/SQLite/MongoDB adapters",
+    "goal":  "Provide file and financial-document APIs with configurable local or S3 storage, database adapters, and signed object access where configured.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "src/index.ts",
+    "expectedFileCount":  45,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  63
+}

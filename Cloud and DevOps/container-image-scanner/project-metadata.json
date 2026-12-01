@@ -1,0 +1,14 @@
+﻿{
+    "id":  "container-image-scanner",
+    "name":  "Container Image Scanner",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/deepfence/SecretScanner",
+    "stack":  "Go; Deepfence SecretScanner; YARA rules; gRPC; container image scanning",
+    "goal":  "Scan container image contents for exposed secrets using YARA-based rules and expose scanning through CLI or gRPC integration.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "main.go",
+    "expectedFileCount":  20,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  59
+}

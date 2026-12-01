@@ -1,0 +1,8 @@
+{
+  "title": "Type-Safe Infrastructure Automation with Pulumi",
+  "stack": "Pulumi · TypeScript · IaC",
+  "summary": "Provision a typed Kubernetes application stack with configuration, reusable components and policy checks.",
+  "kind": "pulumi",
+  "intro": "Review the typed TypeScript deployment and use Pulumi preview/up/destroy against your selected Kubernetes context.",
+  "heading": "Review the Pulumi stack"
+}

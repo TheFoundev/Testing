@@ -1,0 +1,14 @@
+﻿{
+    "id":  "end-to-end-encrypted-chat",
+    "name":  "End-to-End Encrypted Chat",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/segfltt/cmd-chat",
+    "stack":  "Python; asyncio TCP; SRP; Fernet; HKDF",
+    "goal":  "Self-hosted newline-delimited TCP chat prototype using SRP authentication and symmetric message encryption; security properties require review.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "cmd_chat.py",
+    "expectedFileCount":  13,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  19
+}

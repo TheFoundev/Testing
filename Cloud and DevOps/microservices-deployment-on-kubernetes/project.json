@@ -1,0 +1,8 @@
+{
+  "title": "Microservices Deployment on Kubernetes",
+  "stack": "Kubernetes · Docker · YAML",
+  "summary": "Deploy separate frontend, API, background worker and PostgreSQL workloads with probes, resource limits and API autoscaling.",
+  "kind": "kubernetes",
+  "intro": "Inspect the local-cluster deployment workflow and copy the kubectl command. Ordered manifests live in k8s/.",
+  "heading": "Deploy the sample stack"
+}

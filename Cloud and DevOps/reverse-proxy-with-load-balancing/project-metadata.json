@@ -1,0 +1,14 @@
+﻿{
+    "id":  "reverse-proxy-with-load-balancing",
+    "name":  "Reverse Proxy with Load Balancing",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/ClickDevTech/CELERITY-panel",
+    "stack":  "Node.js; Express; MongoDB; Go agent/probes; Docker Compose; Xray/Hysteria integrations",
+    "goal":  "Operate a multi-node proxy-management panel with authenticated APIs, subscriptions, node agents, diagnostics, and deployment tooling; load-balancing is one subsystem.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "index.js",
+    "expectedFileCount":  53,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  299
+}

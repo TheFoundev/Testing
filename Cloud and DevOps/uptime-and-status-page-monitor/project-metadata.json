@@ -1,0 +1,14 @@
+﻿{
+    "id":  "uptime-and-status-page-monitor",
+    "name":  "Uptime \u0026 Status Page Monitor",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/lyc8503/UptimeFlare",
+    "stack":  "Next.js; React; TypeScript; Cloudflare Workers; D1; Wrangler; Apprise/webhooks",
+    "goal":  "Define HTTP/TCP monitors and publish a serverless status page with history, maintenance, incidents, and configurable webhook notifications.",
+    "license":  "Apache-2.0",
+    "licenseWarning":  null,
+    "entry":  "pages/index.tsx",
+    "expectedFileCount":  34,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  72
+}

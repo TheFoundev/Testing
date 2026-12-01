@@ -1,0 +1,84 @@
+{
+    "key":  "encrypted-configuration-management-in-git",
+    "title":  "Encrypted Configuration Management in Git",
+    "domain":  "Cloud \u0026 DevOps",
+    "difficulty":  "Major",
+    "technologies":  [
+                         "Mozilla SOPS",
+                         "age",
+                         "Git",
+                         "Python",
+                         "Ansible"
+                     ],
+    "summary":  "Implement a secrets-in-version-control workflow where config files are encrypted per-environment with age keys, decrypted only in CI, with key rotation and audit trail.",
+    "basis":  "source_run_section",
+    "sourceReference":  "README.md Run/Usage",
+    "steps":  [
+                  {
+                      "title":  "Get the project files",
+                      "detail":  "In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.",
+                      "source":  "Learning workspace",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Extract the ZIP",
+                      "detail":  "In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.",
+                      "source":  "Extracted project folder",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Open the project instructions",
+                      "detail":  "Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.",
+                      "source":  "README.md",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the required tools",
+                      "detail":  "Use the README prerequisites and inspect pyproject.toml to identify the required language/runtime and versions. Install those tools before continuing.",
+                      "source":  "pyproject.toml",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Install Python dependencies",
+                      "detail":  "Install the Python dependencies using the exact environment instructions in pyproject.toml; use a virtual environment so packages stay with this project.",
+                      "source":  "pyproject.toml",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Configure local settings",
+                      "detail":  "Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.",
+                      "source":  "README configuration",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Start the project",
+                      "detail":  "After dependencies are installed, open a terminal in the project folder and run python \"web/server.py\". This is the entry point identified by the project metadata or instructions. If it opens a launcher menu, choose the feature described in theâ€¦",
+                      "source":  "web/server.py",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Install the documented requirements",
+                      "detail":  "Install only the dependencies declared by the source project and use the runtime version specified in its instructions. Source instruction: python3 -m secretsync init --envs dev,staging,prod scaffold config, keys, samples",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Run the documented entry point",
+                      "detail":  "Use the command shown in this project\u0027s Run/Usage section. Keep the terminal open and note its ready message or error. Source instruction: python3 -m secretsync encrypt environments/dev/secrets.enc.yaml --env dev",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Follow the project workflow",
+                      "detail":  "Use the sample input or browser controls documented by the project. Trace the input to the output described in the source instructions. Source instruction: python3 -m secretsync decrypt environments/dev/secrets.enc.yaml --env dev refused locally",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the result",
+                      "detail":  "Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.",
+                      "source":  "App window / terminal output / sample input",
+                      "kind":  "output"
+                  }
+              ]
+}

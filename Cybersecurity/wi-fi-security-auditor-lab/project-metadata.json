@@ -1,0 +1,14 @@
+﻿{
+    "id":  "wi-fi-security-auditor-lab",
+    "name":  "Wi-Fi Security Auditor (lab)",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/Haseebjamal40/wifi-security-auditor",
+    "stack":  "Python standard library; JSON; offline text parsers",
+    "goal":  "Local CLI for dependency/interface information, display-only command references, session notes, and parsing saved scan output; no capture or active Wi-Fi scan.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "cli.py",
+    "expectedFileCount":  10,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  25
+}

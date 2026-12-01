@@ -1,0 +1,18 @@
+1. Get the project files
+   In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.
+2. Extract the ZIP
+   In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.
+3. Open the project instructions
+   Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.
+4. Identify and install dependencies
+   Check the README and extracted folder for dependency files such as requirements.txt, package.json, or composer.json. Install the listed packages with the matching tool, then install any system prerequisites listed for Honeypot with AttackÃ¢â‚¬Â¦
+5. Configure local settings
+   Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.
+6. Start the project
+   From the folder containing package.json, run npm run start; this invokes the project's declared start script.
+7. Project components and startup scripts
+   Begin with a lay explanation of Project components and startup scripts, then trace four code-level source excerpts, callers, tests, and operating boundaries. Trace the named implementation and outputs in this stage.
+8. Synthetic training data and ML pipeline
+   Begin with a lay explanation of Synthetic training data and ML pipeline, then trace four code-level source excerpts, callers, tests, and operating boundaries. Trace the named implementation and outputs in this stage.
+9. Check the result
+   Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.

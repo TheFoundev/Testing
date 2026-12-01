@@ -1,0 +1,5 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phishing URL feature demo</title></head>
+<body><main><h1>Phishing URL feature demo</h1><p>This local demonstration uses a tiny sample dataset and URL text features only. It does not visit or verify websites.</p>
+<form method="post"><label for="url">HTTP(S) URL</label><input id="url" name="url" maxlength="2048" required><button type="submit">Classify</button></form>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}{% if result %}<p role="status">{{ result }}</p>{% endif %}</main></body></html>

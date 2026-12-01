@@ -1,0 +1,14 @@
+﻿{
+    "id":  "phishing-awareness-simulator",
+    "name":  "Phishing Awareness Simulator",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/sepehr-sanaei/Phishing-Mail-Simulator",
+    "stack":  "Python; Django; SMTP configuration",
+    "goal":  "Consent-based phishing-awareness campaign application with educational landing content and campaign reporting, subject to configured mail service.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "campaigns/apps.py",
+    "expectedFileCount":  16,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  31
+}

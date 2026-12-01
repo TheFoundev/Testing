@@ -1,0 +1,82 @@
+{
+    "key":  "type-safe-infrastructure-automation-with-pulumi",
+    "title":  "Type-Safe Infrastructure Automation with Pulumi",
+    "domain":  "Cloud \u0026 DevOps",
+    "difficulty":  "Final-Year",
+    "technologies":  [
+                         "Pulumi",
+                         "TypeScript",
+                         "Kubernetes SDK"
+                     ],
+    "summary":  "Provision a typed Kubernetes namespace, Deployment and Service using stack configuration; preview/up/destroy against an existing cluster, without cloud-cluster creation or policy packs.",
+    "basis":  "source_run_section",
+    "sourceReference":  "README.md Run/Usage",
+    "steps":  [
+                  {
+                      "title":  "Get the project files",
+                      "detail":  "In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.",
+                      "source":  "Learning workspace",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Extract the ZIP",
+                      "detail":  "In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.",
+                      "source":  "Extracted project folder",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Open the project instructions",
+                      "detail":  "Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.",
+                      "source":  "README.md",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the required tools",
+                      "detail":  "Use the README prerequisites and inspect package.json to identify the required language/runtime and versions. Install those tools before continuing.",
+                      "source":  "package.json",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Install JavaScript dependencies",
+                      "detail":  "Open a terminal in the folder containing package.json and run npm install. After installation, use the README\u0027s run command.",
+                      "source":  "package.json",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Configure local settings",
+                      "detail":  "Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.",
+                      "source":  "README configuration",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Start the project",
+                      "detail":  "Follow the README for any required build step. If this is a static site with no build step, open index.html in a browser.",
+                      "source":  "index.html",
+                      "kind":  "start"
+                  },
+                  {
+                      "title":  "Install the documented requirements",
+                      "detail":  "Install only the dependencies declared by the source project and use the runtime version specified in its instructions. Source instruction: From this directory run npm install, pulumi stack init dev, pulumi config set namespace mini-shop, pulumiâ€¦",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Run the documented entry point",
+                      "detail":  "Use the command shown in this project\u0027s Run/Usage section. Keep the terminal open and note its ready message or error. Source instruction: pulumi destroy removes the sample resources.",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Follow the project workflow",
+                      "detail":  "Use the sample input or browser controls documented by the project. Trace the input to the output described in the source instructions. Source instruction: The stack provisions a namespace, typed Deployment and Service; it does not create a cloudâ€¦",
+                      "source":  "README.md Run/Usage",
+                      "kind":  "process"
+                  },
+                  {
+                      "title":  "Check the result",
+                      "detail":  "Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.",
+                      "source":  "App window / terminal output / sample input",
+                      "kind":  "output"
+                  }
+              ]
+}

@@ -1,0 +1,14 @@
+﻿{
+    "id":  "network-packet-sniffer-and-analyzer",
+    "name":  "Network Packet Sniffer \u0026 Analyzer",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/HalilDeniz/TrafficWatch",
+    "stack":  "Python; Scapy; Colorama; PyFiglet",
+    "goal":  "Offline analysis of authorized PCAP files, with protocol filtering, summaries, and selected-packet export.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "app/trafficwatch.py",
+    "expectedFileCount":  8,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  17
+}

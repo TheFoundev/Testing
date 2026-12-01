@@ -1,0 +1,14 @@
+﻿{
+    "id":  "infrastructure-as-code-demo",
+    "name":  "Infrastructure as Code Demo",
+    "domain":  "Cloud, DevOps \u0026 Networking",
+    "repository":  "https://github.com/lreimer/clean-infrastructure-as-code",
+    "stack":  "Terraform; Pulumi; Kubernetes; Docker; Go; TypeScript; AWS examples",
+    "goal":  "Demonstrate reusable infrastructure-as-code examples and automated tests across Terraform, Pulumi, Kubernetes, and Docker.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "terraform/README.md",
+    "expectedFileCount":  13,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  98
+}

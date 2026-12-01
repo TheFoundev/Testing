@@ -1,0 +1,2 @@
+﻿BSSID Channel RSSI WPS Version WPS Locked ESSID
+AA:BB:CC:DD:EE:FF 6 -48 1.0 No Authorized-Lab-Demo

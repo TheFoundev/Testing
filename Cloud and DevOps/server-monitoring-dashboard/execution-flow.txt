@@ -1,0 +1,22 @@
+1. Get the project files
+   In the learning workspace, choose Download source code if it is available; otherwise use the source files supplied with the learning package. Save the ZIP somewhere easy to find.
+2. Extract the ZIP
+   In File Explorer, right-click the ZIP and choose Extract All. Open the extracted project folder; do not run files while they are still inside the ZIP.
+3. Open the project instructions
+   Open README.md first. Read its prerequisites, setup steps, sample input, and Run/Usage section before running commands.
+4. Check the required tools
+   Use the README prerequisites and inspect package.json to identify the required language/runtime and versions. Install those tools before continuing.
+5. Install JavaScript dependencies
+   Open a terminal in the folder containing package.json and run npm ci. After installation, use the README's run command; package.json also defines npm run start.
+6. Configure local settings
+   Before starting, copy any provided .env.example or sample config as instructed. Add required API keys and database settings locally; never publish secrets.
+7. Start the project
+   From the folder containing package.json, run npm run start; this invokes the project's declared start script.
+8. Install declared dependencies
+   Run npm ci when a lockfile is present; otherwise run npm install from this project folder.
+9. Start the declared script
+   Run npm run start; this invokes the exact start script declared in package.json.
+10. Check the running app
+   Use the local URL or ready message documented by the project. Check the browser and terminal for errors.
+11. Check the result
+   Wait for the app window or terminal ready message, open the printed local URL if shown, and try the sample input. If it fails, read the first error and compare it with the README prerequisites.

@@ -1,0 +1,14 @@
+﻿{
+    "id":  "digital-signature-and-certificate-tool",
+    "name":  "Digital Signature \u0026 Certificate Tool",
+    "domain":  "Cybersecurity \u0026 Ethical Hacking",
+    "repository":  "https://github.com/lsnepomuceno/laravel-a1-pdf-sign",
+    "stack":  "PHP; Laravel; signet-pdf",
+    "goal":  "Laravel application for applying and validating PDF digital signatures; inspect configured signing flow and limits in source.",
+    "license":  "MIT",
+    "licenseWarning":  null,
+    "entry":  "composer-dependency-analyser.php",
+    "expectedFileCount":  64,
+    "downloadStatus":  "success",
+    "downloadedFileCount":  184
+}

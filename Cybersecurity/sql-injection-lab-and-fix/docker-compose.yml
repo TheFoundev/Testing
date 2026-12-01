@@ -1,0 +1,31 @@
+services:
+  web:
+    build:
+      context: ./app/web
+    volumes:
+      - ./app/web/src:/var/www/html:ro
+    environment:
+      DB_HOST: db
+      DB_NAME: database
+      DB_USER: sqli_lab
+      DB_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in local .env}
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - db
+    networks:
+      - backend
+  db:
+    image: mysql:5.7
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in local .env}
+      MYSQL_DATABASE: database
+      MYSQL_USER: sqli_lab
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in local .env}
+    volumes:
+      - ./app/db:/docker-entrypoint-initdb.d:ro
+    networks:
+      - backend
+networks:
+  backend:
